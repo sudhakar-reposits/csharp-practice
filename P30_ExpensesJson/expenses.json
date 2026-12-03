@@ -1,0 +1,17 @@
+[
+  {
+    "Date": "2024-01-01",
+    "Category": "Food",
+    "Amount": 12.50
+  },
+  {
+    "Date": "2024-01-02",
+    "Category": "Transport",
+    "Amount": 5.75
+  },
+  {
+    "Date": "2024-01-03",
+    "Category": "Entertainment",
+    "Amount": 20.00
+  }
+]
